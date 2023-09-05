@@ -1,0 +1,10 @@
+* Organize Party [33%]
+** TODO Call people [1/2]
+
+* one
+* two
+
+*** TODO Peter
+*** DONE Sarah
+** TODO Buy food
+** DONE Talk to neighbor
